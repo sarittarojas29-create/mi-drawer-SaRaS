@@ -12,9 +12,10 @@ export class HomeComponent implements OnInit {
     // Use the component constructor to inject providers.
   }
 
-  ngOnInit(): void {
-    // Init your component properties here.
-  }
+  ngOnInit():  void {
+  console.log('Se cargó la pantalla Home')
+  console.dir({ nombre: 'Saray', modulo: 1 })
+}
 
   onDrawerButtonTap(): void {
     const sideDrawer = <RadSideDrawer>Application.getRootView()
