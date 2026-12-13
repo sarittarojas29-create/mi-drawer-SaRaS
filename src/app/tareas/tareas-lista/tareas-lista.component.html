@@ -1,0 +1,16 @@
+<ActionBar title="Tareas"></ActionBar>
+
+<ScrollView>
+    <StackLayout>
+        <GridLayout
+            *ngFor="let tarea of tareas"
+            columns="*, auto"
+            class="nt-drawer__list-item"
+            [nsRouterLink]="['/tareas/detalle', tarea.id]"
+        >
+            <Label col="0" [text]="tarea.titulo" class="p-r-10"></Label>
+            <Label col="1" [text]="tarea.completada ? 'Lista' : 'Pendiente'"></Label>
+        </GridLayout>
+    </StackLayout>
+</ScrollView>
+
