@@ -2,10 +2,11 @@
 
 <ScrollView>
     <StackLayout>
+        <Label [text]="mensajePlataforma" class="p-10"></Label>
         <GridLayout
             *ngFor="let tarea of tareas"
             columns="*, auto"
-            class="nt-drawer__list-item"
+            class="nt-drawer__list-item tarea-item"
             [nsRouterLink]="['/tareas/detalle', tarea.id]"
         >
             <Label col="0" [text]="tarea.titulo" class="p-r-10"></Label>
