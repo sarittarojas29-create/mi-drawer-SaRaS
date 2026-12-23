@@ -65,7 +65,7 @@ ns run android
 
 ## Uso de herramientas de IA
 
-Se usó el asistente **Claude (Anthropic)** como apoyo para consultar dudas y entender comandos y errores. El proyecto fue creado, ejecutado y probado por la autora. *(Ajusta este apartado según las reglas de atribución del curso.)*
+Se usó el asistente **Claude (Anthropic)** como apoyo para consultar dudas y entender comandos y errores. El proyecto fue creado, ejecutado y probado por la autora. 
 
 ## Autoría
 
